@@ -1,0 +1,35 @@
+canonical_identifier: bkk:krp/KR3a0160/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3a0160/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 周生烈子一卷
+  identifiers:
+    krp: KR3a0160
+  tags:
+    tls-dates: dat04500
+    tls-internal: swl
+    kr-categories: KR3a
+  source:
+    repository: tls-texts
+    path: data/tls/KR3a0160.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3a0160_001-CHANT.yaml, hash: 'sha256:01f4e66610166b5a7139ae62baefd19f54c7b0b8a765ae7ae5bcbaa7ab700388'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3a0160_001-CHANT.markers.yaml, hash: 'sha256:d99246c90ac7e004d858c11e006fb8459bb63264aa9d8cef3270ce2b7c337145'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3a0160_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 271
+  label: 周生烈子
+  type: section
+  level: 1
+hash: sha256:789533210b0790357d0a21958c0f4eedc241323010b14e3342419cd88b14dcfa

@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3a0160/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 周生烈子天下所以平者政平也政所以平者心平也心所以平者衡平也衡所以平者銖兩平也銖兩所平者毫釐平也無所不均也無所不平也謂之太平夫天之于物無所偏以君之散恩無所內外太平御覽心者眾智之門要物皆求於心太平御覽口者言之門太平御覽夫忠謇朝之把扒正人國之掃篲也秉把執篲除凶掃穢國之福主之利也太平御覽舜嘗駕五龍以騰唐衢武嘗服九駮以馳文塗此上御也困學紀聞居堯舜之位而不行唐虞之政者猶反衣狐白步牽騄耳太平御覽桀紂是湯武之梯秦項是大漢之階也四逆不興則三順不勝太平御覽夫獵葉之風不應八節太平御覽行賞不洽是春半生也行罰不威是秋半死也半生之春不洽于仁半死之秋不專于義太平御覽
+  hash: sha256:6d79d316e625805147b1e2efc62b27e9b290548900a9adc714b4ba762f233a10
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3a0160_CHANT_001-1a.1-h}
+metadata:
+  title: 周生烈子一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3a0160.xml
+hash: sha256:01f4e66610166b5a7139ae62baefd19f54c7b0b8a765ae7ae5bcbaa7ab700388
