@@ -18,9 +18,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3a0160_001.yaml, hash: 'sha256:d059fcf3be3ceb859a057ccf82f2c3c127e0730d0e43b6e358524c1e3de039e0'}
+  - {seq: 1, filename: KR3a0160_001.yaml, hash: 'sha256:01f4e66610166b5a7139ae62baefd19f54c7b0b8a765ae7ae5bcbaa7ab700388'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3a0160_001.markers.yaml, hash: 'sha256:c59c65f55cc3b4b03c8e6ff810d04a29b419226ba3c66065014bbf353178175a'}
+  - {seq: 1, role: markers, filename: assets/KR3a0160_001.markers.yaml, hash: 'sha256:e969ecfcd0079a6a05978ae853aa8e40e87817a323ba15ad58576328ec518e97'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,7 +32,4 @@ table_of_contents:
   label: 周生烈子
   type: section
   level: 1
-hash: sha256:3855617f3507fb13da4e699865f1de2e902979855611678199596482bb226631
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ee8cd98d665e30d637d6977bdf1b132b67c130624c4fde2d351a7db73a1808a6
